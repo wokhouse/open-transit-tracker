@@ -2407,6 +2407,13 @@
       "date": "2026-12-04"
     },
     {
+      "agency_slug": "montreal-metro",
+      "vehicle": "10-491",
+      "vehicle_num": 10,
+      "line": null,
+      "date": "2026-12-12"
+    },
+    {
       "agency_slug": "sfmta",
       "vehicle": "1056",
       "vehicle_num": 1056,
