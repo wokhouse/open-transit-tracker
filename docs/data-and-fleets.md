@@ -32,7 +32,7 @@ description from it. The subtitle element is `hidden` until the data loads.
 
 Slugs: `sfmta` (MUNI Bus + Muni Metro merged into one SFMTA agency, 1093
 fleet), `bart`, `caltrain`, `ac-transit`, `golden-gate-transit` (added
-2026-10-16), `marin-transit` (added 2026-10-19), `vta` (added 2026-11-02), `montreal-metro` (added 2026-12-12).
+2026-10-16), `marin-transit` (added 2026-10-19), `vta` (added 2026-11-02), `stm` (added 2026-12-12).
 
 The old slugs `sfmta-bus` and `muni-metro` are legacy: `server.py` maps them
 to `sfmta` on POST and DELETE. The DB migration ran in place (`UPDATE
@@ -47,7 +47,7 @@ SUM(fleet_ranges.effective_count) == agencies.total_fleet   # per agency
 
 `effective_count` is `len(cars)` when `cars` is set, else `count`. Check the
 invariant after any fleet edit. All agencies reconciled: sfmta 1093, bart
-1070, caltrain 161, ac-transit 687, golden-gate-transit 124, marin-transit 82 (2026-10-19), vta 523 (2026-11-02), montreal-metro 999 (2026-12-12).
+1070, caltrain 161, ac-transit 687, golden-gate-transit 124, marin-transit 82 (2026-10-19), vta 523 (2026-11-02), stm 3105 (2026-12-12).
 
 ## Rides outside the ranges
 
@@ -159,33 +159,56 @@ service"), TransSee `fleetfind?a=vta` live spot checks 2026-11-02 (0140,
 6201, 7401, 7437, 8301, 0902, 0995, 0996 seen in revenue; 0200, 6416, 8345,
 all 44 old-diesel IDs, and 5501–5535 seen absent).
 
-## Montreal Metro (added 2026-12-12)
+## Société de transport de Montréal (added 2026-12-12)
 
-`montreal-metro`, `total_fleet` = 999 (360 MR-73 + 639 MPM-10). Two ranges,
-both `cars` lists because the numbering is irregular:
+`stm`, `total_fleet` = 3105 (2106 buses + 360 MR-73 + 639 MPM-10). Seven
+ranges, all `cars` lists because the numbering is irregular (YY-NNN for
+buses, set-car for metro).
 
-- MR-73 metro car (1976-1980): 360 cars — the 120 active 3-car elements of
-  the Bombardier MR-73 fleet. Each element is 2 motor cars (79-5xx) + 1
-  trailer (78-xxx). 21 elements (63 cars) were retired in June 2021 and are
-  excluded: sets 1, 4, 5, 6, 12, 13, 15, 17, 37, 42, 44, 58, 85, 90, 91, 92,
-  101, 117, 121, 138, 139 (set numbers per VehicleOverLoad; car 79-501 was
-  gifted to Alstom's La Pocatière plant).
-- MPM-10 "Azur" metro car (2015-2021): 639 cars — 71 nine-car
-  Bombardier-Alstom consists, all in service. Numbering is 10-<set><car>:
-  set 01-71, car 1-9, cab cars ending in 1 and 9 (10-011..10-019 through
-  10-711..10-719). The last train entered service in December 2021.
+Buses (CPTDB Wiki active roster, 2026-12-12):
 
-Excluded: the MR-63 fleet (Canadian Vickers, 1966-2018), fully retired on
-June 21, 2018 — the retired-series precedent (GGT 901-923, VTA old diesels).
+- Nova Bus LFS diesel (2007-2012): 849 — 27-501..27-536, 28-001..28-132,
+  29-001..29-156, 30-001..30-256, 31-001..31-237, 32-001..32-032.
+- Nova Bus LFS Artic (2009-2013): 257 — 29-801..29-858, 30-801..30-882,
+  31-801..31-862, 32-801..32-810, 33-801..33-845.
+- Nova Bus LFS HEV (2016-2024): 871 — 36-001..36-051, 37-001..37-107,
+  38-001..38-100, 39-001..39-150, 40-001..40-251, 41-001..41-129,
+  42-001..42-049, 44-001..44-034.
+- New Flyer XE40 electric (2019-2020): 29 — 40-902..40-930. 40-901 never
+  entered service and is excluded.
+- Nova Bus LFSe+ electric (2025-2026): 100 — 45-001..45-026, 46-001..46-074.
 
-Sources: Wikipedia "Montreal Metro" (MR-73: 360 in service, 63 retired 2021;
-MPM-10: 639 cars in 71 trainsets), Wikipedia "MR-73" (fleet numbers 79-501
-to 79-782 motor, 78-001 to 78-141 trailer), CPTDB Wiki "Société de transport
-de Montréal Métro" (total fleet 999; MPM-10 numbered in 9-car sets),
-fr.wikipedia "MPM-10" (numbering 10-01x to 10-71x), VehicleOverLoad wiki
-per-set status tables (the 21 retired MR-73 elements; all 71 MPM-10 sets
-active), STM press release 2021-06-04 (63 MR-73 cars withdrawn; 67th of 71
-Azur trains delivered), transphoto.org rosters (both numbering schemes).
+Metro:
+
+- MR-73 metro car (1976-1980): 360 — the 120 active 3-car elements of the
+  Bombardier MR-73 fleet. Each element is 2 motor cars (79-5xx) + 1 trailer
+  (78-xxx). 21 elements (63 cars) retired June 2021 are excluded: sets 1, 4,
+  5, 6, 12, 13, 15, 17, 37, 42, 44, 58, 85, 90, 91, 92, 101, 117, 121, 138,
+  139 (set numbers per VehicleOverLoad; car 79-501 was gifted to Alstom's
+  La Pocatière plant).
+- MPM-10 "Azur" metro car (2015-2021): 639 — 71 nine-car Bombardier-Alstom
+  consists, all in service. Numbering 10-<set><car>: set 01-71, car 1-9, cab
+  cars ending in 1 and 9 (10-011..10-019 through 10-711..10-719). The last
+  train entered service December 2021.
+
+Excluded: the MR-63 fleet (retired June 21, 2018); 40-901 (XE40 never entered
+service); BYD K7M 39-701..39-704 (stored minibuses, never in revenue service);
+the 47-xxx/48-xxx LFSe+ batches (on order for 2027-2028); the 1981 GM New
+Look 44-131..44-150 (retired December 2002); paratransit vehicles.
+
+Count note: the roster counts every non-retired vehicle (2106 buses). STM's
+published in-service figures are lower — Budget 2026 and CTV report ~1,849
+buses, FleetSighter tracks 1,851 — because a registry also holds stored,
+reserve, and withdrawal-in-process vehicles. The per-vehicle roster is the
+source of truth here; the invariant sums the roster rows.
+
+Sources: CPTDB Wiki "Société de transport de Montréal" (active bus roster and
+metro roster), Wikipedia "Société de transport de Montréal" (current vehicle
+table), Wikipedia "Montreal Metro" and "MR-73" (metro counts and numbering),
+fr.wikipedia "MPM-10" (numbering), VehicleOverLoad wiki (roster cross-check),
+CPTDB Wiki 44-1xx page (GM New Looks retired 2002), STM press release
+2021-06-04, STM "Budget 2026" (in-service figures), FleetSighter (tracked
+counts).
 
 ## All-agency fleet audit (2026-10-11)
 
