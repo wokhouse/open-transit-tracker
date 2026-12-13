@@ -5983,8 +5983,36 @@
     },
     {
       "agency_slug": "stm",
+      "vehicle": "10-357",
+      "vehicle_num": 10,
+      "line": null,
+      "date": "2026-12-12"
+    },
+    {
+      "agency_slug": "stm",
       "vehicle": "10-491",
       "vehicle_num": 10,
+      "line": null,
+      "date": "2026-12-12"
+    },
+    {
+      "agency_slug": "stm",
+      "vehicle": "10-588",
+      "vehicle_num": 10,
+      "line": null,
+      "date": "2026-12-12"
+    },
+    {
+      "agency_slug": "stm",
+      "vehicle": "32-027",
+      "vehicle_num": 32,
+      "line": null,
+      "date": "2026-12-12"
+    },
+    {
+      "agency_slug": "stm",
+      "vehicle": "41-050",
+      "vehicle_num": 41,
       "line": null,
       "date": "2026-12-12"
     },
