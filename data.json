@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "agencies": [
     {
       "slug": "ac-transit",
@@ -6001,6 +6001,20 @@
       "vehicle_num": 10,
       "line": null,
       "date": "2026-12-12"
+    },
+    {
+      "agency_slug": "stm",
+      "vehicle": "28-024",
+      "vehicle_num": 28,
+      "line": null,
+      "date": "2026-12-13"
+    },
+    {
+      "agency_slug": "stm",
+      "vehicle": "32-004",
+      "vehicle_num": 32,
+      "line": null,
+      "date": "2026-12-14"
     },
     {
       "agency_slug": "stm",
