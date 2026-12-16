@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "agencies": [
     {
       "slug": "ac-transit",
@@ -5679,6 +5679,13 @@
       "vehicle_num": 6680,
       "line": null,
       "date": "2026-07-20"
+    },
+    {
+      "agency_slug": "sfmta",
+      "vehicle": "6688",
+      "vehicle_num": 6688,
+      "line": null,
+      "date": "2026-12-15"
     },
     {
       "agency_slug": "sfmta",
