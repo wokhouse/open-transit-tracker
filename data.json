@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "agencies": [
     {
       "slug": "ac-transit",
@@ -4639,6 +4639,13 @@
     },
     {
       "agency_slug": "sfmta",
+      "vehicle": "2075",
+      "vehicle_num": 2075,
+      "line": null,
+      "date": "2026-12-16"
+    },
+    {
+      "agency_slug": "sfmta",
       "vehicle": "2078",
       "vehicle_num": 2078,
       "line": null,
@@ -4741,6 +4748,13 @@
       "vehicle_num": 2161,
       "line": null,
       "date": "2026-08-29"
+    },
+    {
+      "agency_slug": "sfmta",
+      "vehicle": "2166",
+      "vehicle_num": 2166,
+      "line": null,
+      "date": "2026-12-16"
     },
     {
       "agency_slug": "sfmta",
@@ -5217,6 +5231,13 @@
       "vehicle_num": 5825,
       "line": null,
       "date": "2026-11-10"
+    },
+    {
+      "agency_slug": "sfmta",
+      "vehicle": "5826",
+      "vehicle_num": 5826,
+      "line": null,
+      "date": "2026-12-16"
     },
     {
       "agency_slug": "sfmta",
@@ -5759,6 +5780,13 @@
     },
     {
       "agency_slug": "sfmta",
+      "vehicle": "7217",
+      "vehicle_num": 7217,
+      "line": null,
+      "date": "2026-12-17"
+    },
+    {
+      "agency_slug": "sfmta",
       "vehicle": "7225",
       "vehicle_num": 7225,
       "line": null,
@@ -5917,6 +5945,13 @@
       "vehicle_num": 8770,
       "line": null,
       "date": "2026-07-25"
+    },
+    {
+      "agency_slug": "sfmta",
+      "vehicle": "8803",
+      "vehicle_num": 8803,
+      "line": null,
+      "date": "2026-12-16"
     },
     {
       "agency_slug": "sfmta",
