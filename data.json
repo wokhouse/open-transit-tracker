@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "agencies": [
     {
       "slug": "ac-transit",
@@ -4450,6 +4450,13 @@
     },
     {
       "agency_slug": "caltrain",
+      "vehicle": "3131",
+      "vehicle_num": 3131,
+      "line": null,
+      "date": "2026-12-21"
+    },
+    {
+      "agency_slug": "caltrain",
       "vehicle": "3151",
       "vehicle_num": 3151,
       "line": null,
@@ -4489,6 +4496,13 @@
       "vehicle_num": 3252,
       "line": null,
       "date": "2026-11-05"
+    },
+    {
+      "agency_slug": "caltrain",
+      "vehicle": "3253",
+      "vehicle_num": 3253,
+      "line": null,
+      "date": "2026-12-20"
     },
     {
       "agency_slug": "caltrain",
