@@ -5759,6 +5759,13 @@
     },
     {
       "agency_slug": "sfmta",
+      "vehicle": "6682",
+      "vehicle_num": 6682,
+      "line": null,
+      "date": "2026-12-23"
+    },
+    {
+      "agency_slug": "sfmta",
       "vehicle": "6688",
       "vehicle_num": 6688,
       "line": null,
