@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "agencies": [
     {
       "slug": "ac-transit",
@@ -4450,6 +4450,13 @@
     },
     {
       "agency_slug": "caltrain",
+      "vehicle": "3052",
+      "vehicle_num": 3052,
+      "line": null,
+      "date": "2026-12-25"
+    },
+    {
+      "agency_slug": "caltrain",
       "vehicle": "3131",
       "vehicle_num": 3131,
       "line": null,
@@ -4832,6 +4839,13 @@
       "vehicle_num": 3033,
       "line": null,
       "date": "2026-11-10"
+    },
+    {
+      "agency_slug": "sfmta",
+      "vehicle": "3052",
+      "vehicle_num": 3052,
+      "line": null,
+      "date": "2026-12-25"
     },
     {
       "agency_slug": "sfmta",
